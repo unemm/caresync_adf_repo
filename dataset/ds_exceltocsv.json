@@ -1,0 +1,39 @@
+{
+	"name": "ds_exceltocsv",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "exceltosql",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "Excel",
+		"typeProperties": {
+			"sheetName": "Sheet1",
+			"location": {
+				"type": "AzureBlobStorageLocation",
+				"fileName": "exceltosql.xlsx",
+				"container": "studentdatacopyfromexceltosql"
+			},
+			"firstRowAsHeader": true
+		},
+		"schema": [
+			{
+				"name": "stideintid",
+				"type": "String"
+			},
+			{
+				"name": "name",
+				"type": "String"
+			},
+			{
+				"name": "department",
+				"type": "String"
+			},
+			{
+				"name": "age",
+				"type": "String"
+			}
+		]
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

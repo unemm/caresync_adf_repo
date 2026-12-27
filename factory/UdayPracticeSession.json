@@ -1,0 +1,16 @@
+{
+	"name": "UdayPracticeSession",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "02a6b90e-7f14-42f0-8f02-b67bf65a4421",
+		"tenantId": "85c9d741-ce14-4df4-b8d8-8d278531f3ae"
+	}
+}
